@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap");
+/* Header */
+header {
+  width: 100vw;
+  padding: 20px 100px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  font-family: "Roboto", sans-serif;
+  background-color: aliceblue;
+  position: relative;
+  z-index: 10000;
+}
+header img {
+  width: 200px;
+}
+header a {
+  text-decoration: none;
+  color: #000;
+}
+.active {
+  font-weight: 800;
+  color: green;
+}
+.inactive {
+  font-weight: 800;
+  color: black;
+}
+/* End Header */
+/* Hero Section */
+.container {
+  background-image: url(./img/img/IMG-20251024-WA0018.jpg);
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding-left: 50px;
+  font-family: "Inter", sans-serif;
+  line-height: 2.4;
+  letter-spacing: 0.3px;
+}
+
+.col {
+  width: 40vw;
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transform: translateY(-60px);
+}
+.col h1 {
+  font-size: 40px;
+  color: #00a77f;
+  text-transform: capitalize;
+  font-weight: 800;
+}
+.col p {
+  font-size: 20px;
+  color: #afb2e0;
+  font-weight: 800;
+}
+/* End Hero Section */
+/* Start Feature Section */
+/* General Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Section container */
+.features {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 23px;
+  padding: 48px 32px;
+  overflow-x: auto;
+}
+
+/* Individual Feature Card */
+.feature {
+  background: #f7f9fb;
+  border-radius: 16px;
+  padding: 23px;
+  text-align: center;
+  width: 240px;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  position: relative;
+}
+
+/* Image mockup */
+.feature img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+/* Icon and Text */
+.icon {
+  font-size: 31px;
+  color: #0abf53;
+  margin-bottom: 13px;
+}
+
+.feature h3 {
+  color: #081f4d;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* Hover Effect */
+.feature:hover {
+  background: #0abf53;
+  color: white;
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.feature:hover h3,
+.feature:hover p,
+.feature:hover .icon {
+  color: white;
+}
+
+/* End Hero Section */
+
+
+/* Our Services Section */
+#services{
+  width: 100vw;
+}
+.title h2{
+color: #360778;
+font-size: 40px;
+font-weight: bold;
+}
+.title{
+  margin-left: auto
+}
+.services{
+  width: inherit;
+  height: 37vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  color: #fff;
+}
+.services img{
+  width: 900px;
+  height: 710px;
+  border-radius:40px ;
+}
+.col2{
+  width: 60vw;
+}
+.col2 h2{
+  font-size: 70px;
+  font-weight: 750;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.col2 p{
+  font-size: 40px;
+  font-weight: 350;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.colored{
+  background-color: #1FC69D;
+}
+.second h2{
+  color: #1FC69D;
+}
+.second p{
+  color: #360778;
+}
+/* End Section Section */
